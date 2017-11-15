@@ -22,4 +22,4 @@ somewhere in your header, so:
 The entire animation is inside a class.
 
 Once you added this line, you can create one or more eSheeps.
-Go to the second step to find out how.
+Go to the [second step](https://github.com/Adrianotiger/web-esheep/wiki/Add-new-sheep-to-webpage) to find out how.
